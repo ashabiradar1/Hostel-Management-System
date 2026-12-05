@@ -297,6 +297,123 @@ Dashboard:
 
 
 
+Room occupents:
+
+
+
+
+
+
+
+
+
+<img width="965" height="476" alt="room-occupants - Copy" src="https://github.com/user-attachments/assets/f4ce05b8-5595-4888-b3fa-bea609ff4785" />
+
+
+
+
+
+
+
+
+Add fees:
+
+
+
+
+
+
+
+
+
+
+<img width="959" height="493" alt="5" src="https://github.com/user-attachments/assets/de3978c0-e7ae-4a4d-a90c-8523032ffe84" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+Update student:
+
+
+
+
+
+
+
+
+
+
+
+<img width="958" height="509" alt="Screenshot 2026-11-30 231627" src="https://github.com/user-attachments/assets/e05cabfc-c9d9-4974-be32-2221219d4023" />
+
+
+
+
+
+
+
+
+
+
+Delete student:
+
+
+
+
+
+
+
+
+
+
+<img width="960" height="471" alt="3" src="https://github.com/user-attachments/assets/f1ffad0a-ab29-4b2d-8846-8769b5561edb" />
+
+
+
+
+
+
+
+
+
+
+
+
+Report:
+
+
+
+
+
+
+
+
+
+
+<img width="951" height="481" alt="2" src="https://github.com/user-attachments/assets/d42f17da-7697-4986-9886-cb654df12e4d" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
