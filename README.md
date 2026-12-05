@@ -278,5 +278,25 @@ The backend automatically calculates the pending fee amount.
 
 ##screenshorts
 
+Dashboard:
+
+
+
+
+
+
+
+
+
+
+<img width="947" height="565" alt="Screenshot 2026-11-30 230207" src="https://github.com/user-attachments/assets/b14c6d27-6647-456c-be29-a6e12ab79dff" />
+
+
+
+
+
+
+
+
 
 
