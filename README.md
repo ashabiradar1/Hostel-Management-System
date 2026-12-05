@@ -271,16 +271,12 @@ The backend automatically calculates the pending fee amount.
 - Cloud deployment.
 - Dashboard reports and charts.
 
-## 13. Conclusion
+##live demo-
 
-The Hostel Management System provides a simple and effective way to manage hostel student information and fee records.
 
-It reduces manual work, improves record management, and provides accurate student and fee information through a user-friendly interface.
 
-The project demonstrates the practical use of Java, Spring Boot, REST APIs, MySQL, and frontend technologies.
 
-## 14. Author
+##screenshorts
 
-**Asha Biradar**
 
-Project: Hostel Management System
+
